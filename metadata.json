@@ -1,0 +1,6 @@
+{
+  "name": "Automated Data Catalog & Lineage Tool",
+  "description": "An interactive prototype and script generator for cataloging raw wind turbine IoT metadata and financial metrics, mapping data lineage, and ensuring data governance principles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
